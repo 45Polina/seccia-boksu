@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#101b2a">
+<title>ТИГР-ЛЕВ — дитяча секція боксу</title>
+<style>
+:root{--navy:#101b2a;--navy2:#18283c;--gold:#f2bf45;--cream:#fff9ed;--ink:#172235;--muted:#667085}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#f7f8fa;line-height:1.6}
+a{color:inherit}.wrap{width:min(1100px,92%);margin:auto}
+header{background:rgba(16,27,42,.96);color:white;position:sticky;top:0;z-index:5;border-bottom:1px solid #ffffff20}
+nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;font-weight:900;letter-spacing:1px;font-size:1.25rem}
+.logo{width:48px;height:48px;border-radius:14px;background:var(--gold);display:grid;place-items:center;color:var(--navy);font-size:25px}
+.navlinks{display:flex;gap:22px;align-items:center}.navlinks a{text-decoration:none;color:#e7edf5;font-size:.92rem}
+.navlinks a:hover{color:var(--gold)}.menu{display:none;background:none;border:1px solid #ffffff55;color:white;border-radius:8px;padding:8px 11px;font-size:1.1rem}
+.hero{background:radial-gradient(circle at 80% 25%,#31445d 0,#18283c 35%,#101b2a 72%);color:white;padding:90px 0 82px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:38px}
+.eyebrow{color:var(--gold);font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:.82rem}
+h1{font-size:clamp(2.7rem,6vw,5rem);line-height:.98;margin:15px 0 20px;letter-spacing:-2px}
+h1 span{color:var(--gold)}.hero p{font-size:1.12rem;color:#d6deea;max-width:560px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:14px 21px;border-radius:10px;text-decoration:none;font-weight:800;transition:.2s}
+.btn:hover{transform:translateY(-2px)}.primary{background:var(--gold);color:#182235}.secondary{border:1px solid #ffffff70;color:white}
+.hero-art{min-height:330px;border:1px solid #ffffff22;border-radius:28px;background:linear-gradient(145deg,#263b54,#111c2b);display:grid;place-items:center;position:relative;overflow:hidden}
+.hero-art:before,.hero-art:after{content:"";position:absolute;border:2px solid #f2bf4540;border-radius:50%;width:270px;height:270px}
+.hero-art:after{width:350px;height:350px}
+.mascot{font-size:clamp(7rem,17vw,12rem);z-index:1;filter:drop-shadow(0 12px 15px #0008)}
+.art-label{position:absolute;bottom:20px;z-index:2;color:var(--gold);font-weight:900;letter-spacing:4px}
+section{padding:76px 0}.section-head{text-align:center;max-width:680px;margin:0 auto 38px}
+.section-head .eyebrow{color:#a87914}h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;margin:8px 0 12px;color:var(--navy)}
+.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{background:white;border:1px solid #e8ebef;border-radius:18px;padding:25px;box-shadow:0 8px 25px #17223508}
+.icon{width:48px;height:48px;border-radius:14px;background:#fff2ce;display:grid;place-items:center;font-size:1.5rem;margin-bottom:14px}
+.card h3{margin:0 0 8px;color:var(--navy)}.card p{margin:0;color:var(--muted)}
+.schedule{background:#fff}.schedule-box{max-width:760px;margin:auto;background:white;border:1px solid #e7eaf0;border-radius:18px;overflow:hidden;box-shadow:0 12px 35px #1722350c}
+.schedule-row{display:flex;justify-content:space-between;align-items:center;padding:20px 25px;border-bottom:1px solid #edf0f3;font-weight:700}
+.schedule-row:last-child{border:0}.time{background:#fff2ce;color:#77540b;border-radius:30px;padding:7px 14px;font-size:.93rem}
+.coach{background:var(--navy);color:white}.coach-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:35px;align-items:center}
+.coach-icon{min-height:240px;border-radius:22px;background:linear-gradient(145deg,#314760,#1a2a3e);display:grid;place-items:center;font-size:6rem}
+.coach h2{color:white}.coach p{color:#d4dce7}.coach .eyebrow{color:var(--gold)}
+.result{background:linear-gradient(135deg,#fff9eb,#fff);border:1px solid #f2dfb4;border-radius:22px;padding:32px;text-align:center;max-width:700px;margin:auto}
+.medal{font-size:3rem}.place{font-size:2rem;font-weight:900;color:#9b6b0c;margin:5px 0}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.contact-item{display:flex;gap:15px;align-items:flex-start;background:white;border:1px solid #e8ebef;padding:22px;border-radius:16px}
+.contact-item .icon{flex-shrink:0;margin:0}.contact-item small{display:block;color:var(--muted);margin-bottom:3px}.contact-item strong{overflow-wrap:anywhere}
+.cta{background:var(--gold);padding:55px 0;text-align:center}.cta h2{margin-top:0}.cta p{margin:0 0 22px}
+.cta .btn{background:var(--navy);color:white}
+footer{background:#0b1420;color:#cbd4df;padding:27px 0;text-align:center;font-size:.9rem}
+footer strong{color:var(--gold)}
+@media(max-width:760px){.hero-grid,.coach-grid{grid-template-columns:1fr}.hero{padding:65px 0}.hero-art{min-height:240px}.cards{grid-template-columns:1fr}.contact-grid{grid-template-columns:1fr}.navlinks{display:none;position:absolute;top:75px;left:0;right:0;background:var(--navy);padding:18px 5%;flex-direction:column;align-items:flex-start}.navlinks.open{display:flex}.menu{display:block}section{padding:58px 0}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#home"><span class="logo">🐯</span><span>ТИГР-ЛЕВ</span></a>
+      <button class="menu" aria-label="Відкрити меню" onclick="document.querySelector('.navlinks').classList.toggle('open')">☰</button>
+      <div class="navlinks">
+        <a href="#about">Про нас</a><a href="#schedule">Розклад</a><a href="#coach">Тренер</a><a href="#results">Досягнення</a><a href="#contacts">Контакти</a>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="eyebrow">Дитяча секція боксу · 7–12 років</div>
+      <h1>СИЛА.<br><span>ХАРАКТЕР.</span><br>ПЕРЕМОГА.</h1>
+      <p>«ТИГР-ЛЕВ» — місце, де діти розвивають силу, витривалість, координацію та впевненість у собі.</p>
+      <div class="actions"><a class="btn primary" href="#contacts">Записатися на тренування</a><a class="btn secondary" href="#schedule">Переглянути розклад</a></div>
+    </div>
+    <div class="hero-art" aria-label="Символ секції — тигр">
+      <div class="mascot">🐯</div><div class="art-label">ТИГР-ЛЕВ</div>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Про нашу секцію</div><h2>Спорт, розвиток і командний дух</h2><p>Допомагаємо дітям робити перші кроки у боксі в дружній та організованій атмосфері.</p></div>
+    <div class="cards">
+      <article class="card"><div class="icon">🥊</div><h3>Основи боксу</h3><p>Знайомство з технікою боксу та поступове опанування спортивних навичок.</p></article>
+      <article class="card"><div class="icon">⚡</div><h3>Фізичний розвиток</h3><p>Розвиток координації, швидкості, витривалості та загальної фізичної підготовки.</p></article>
+      <article class="card"><div class="icon">🤝</div><h3>Повага і дисципліна</h3><p>Вчимося працювати в команді, дотримуватися правил і поважати одне одного.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="schedule" id="schedule">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Плануйте свій час</div><h2>Розклад занять</h2><p>Тренування проходять тричі на тиждень.</p></div>
+    <div class="schedule-box">
+      <div class="schedule-row"><span>Понеділок</span><span class="time">16:00–18:00</span></div>
+      <div class="schedule-row"><span>Середа</span><span class="time">16:00–18:00</span></div>
+      <div class="schedule-row"><span>П’ятниця</span><span class="time">16:00–18:00</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="coach" id="coach">
+  <div class="wrap coach-grid">
+    <div class="coach-icon">🥊</div>
+    <div><div class="eyebrow">Ваш наставник</div><h2>Тренер секції</h2><h3 style="font-size:1.6rem;margin:0">Панас Непогас</h3><p>Тренер дитячої секції боксу «ТИГР-ЛЕВ».</p></div>
+  </div>
+</section>
+
+<section id="results">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Наші досягнення</div><h2>Прагнемо до нових вершин</h2><p>Кожен результат — це крок уперед і привід пишатися своєю працею.</p></div>
+    <div class="result"><div class="medal">🥇</div><div class="place">1 місце</div><h3>Крижопільська олімпіада</h3><p>Досягнення, зазначене секцією «ТИГР-ЛЕВ».</p></div>
+  </div>
+</section>
+
+<section id="contacts" style="background:#f0f2f5">
+  <div class="wrap">
+    <div class="section-head"><div class="eyebrow">Приєднуйтесь</div><h2>Запишіться на тренування</h2><p>Зв’яжіться з нами, щоб уточнити деталі занять і запису дитини.</p></div>
+    <div class="contact-grid">
+      <div class="contact-item"><div class="icon">📍</div><div><small>Адреса секції</small><strong>Крижопіль, вулиця Потужності, 67</strong></div></div>
+      <div class="contact-item"><div class="icon">📞</div><div><small>Телефон</small><strong><a href="tel:+380000000000">+380 00 000 00 00</a></strong></div></div>
+      <div class="contact-item"><div class="icon">🕒</div><div><small>Час тренувань</small><strong>Пн, Ср, Пт · 16:00–18:00</strong></div></div>
+      <div class="contact-item"><div class="icon">👦</div><div><small>Вікова група</small><strong>Діти 7–12 років</strong></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cta">
+  <div class="wrap"><h2>Готові зробити перший крок?</h2><p>«ТИГР-ЛЕВ» — виховуємо силу духу та любов до спорту.</p><a class="btn" href="tel:+380000000000">Зателефонувати: +380 00 000 00 00</a></div>
+</section>
+</main>
+<footer><div class="wrap"><strong>ТИГР-ЛЕВ</strong> · Дитяча секція боксу · Крижопіль<br>© 2026 Усі права захищені.</div></footer>
+<script>
+document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.querySelector('.navlinks').classList.remove('open')));
+</script>
+</body>
+</html>
